@@ -1,1 +1,248 @@
 @import "tailwindcss";
+
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1200px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+
+.bg-slate-700 {
+  background-color: #2d3748; 
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-5 {
+  margin-top: 1.25rem;
+}
+
+.p-20 {
+  padding: 5rem;
+}
+
+.md\:shadow-xl\/30 {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.rounded-xl {
+  border-radius: 1rem;
+}
+
+.md\:drop-shadow-lg {
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+.mr-5 {
+  margin-right: 1.25rem;
+}
+
+.ml-5 {
+  margin-left: 1.25rem;
+}
+
+.w-32 {
+  width: 8rem;
+}
+
+.h-32 {
+  height: 8rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.bg-gray-300 {
+  background-color: #e2e8f0;
+}
+
+.hidden {
+  display: none;
+}
+
+.md\:block {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.md\:flex-row {
+  flex-direction: row;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.space-y-4 {
+  margin-bottom: 1rem;
+}
+
+.md\:space-y-0 {
+  margin-bottom: 0;
+}
+
+.md\:space-x-6 {
+  margin-right: 1.5rem;
+}
+
+.md\:text-lg {
+  font-size: 1.125rem;
+}
+
+.lg\:text-xl {
+  font-size: 1.25rem;
+}
+
+.xl\:text-2xl {
+  font-size: 1.5rem;
+}
+
+.text-white {
+  color: #ffffff;
+}
+
+.font-sans {
+  font-family: 'Sans-serif';
+}
+
+.md\:text-3xl {
+  font-size: 1.875rem;
+}
+
+.lg\:text-4xl {
+  font-size: 2.25rem;
+}
+
+.xl\:text-4xl {
+  font-size: 2.25rem;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.md\:lg {
+  font-size: 1.125rem;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.decoration-blue-900 {
+  text-decoration-color: #1a365d;
+}
+
+.decoration-solid {
+  text-decoration-style: solid;
+}
+
+.decoration-2 {
+  text-decoration-thickness: 2px;
+}
+
+.underline-offset-4 {
+  text-underline-offset: 4px;
+}
+
+/* Grid section for places */
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.sm\:grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.md\:grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.lg\:grid-cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.bg-pink-300 {
+  background-color: #fbb6ce;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.md\:shadow-xl\/20 {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.md\:drop-shadow-lg {
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.text-blue-900 {
+  color: #1e3a8a;
+}
+
+.mb-5 {
+  margin-bottom: 1.25rem;
+}
+
+
+@media (min-width: 768px) {
+  .md\:block {
+    display: block;
+  }
+  
+  .md\:text-3xl {
+    font-size: 1.875rem;
+  }
+  
+  .md\:shadow-xl\/30 {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .md\:drop-shadow-lg {
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+  }
+  
+  .md\:space-y-0 {
+    margin-bottom: 0;
+  }
+
+  .md\:space-x-6 {
+    margin-right: 1.5rem;
+  }
+
+  .md\:text-lg {
+    font-size: 1.125rem;
+  }
+}
