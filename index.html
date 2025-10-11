@@ -1,46 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/src/output.css">
-    <title>Hello Tailwind</title>
-    <script>
-        
-        function toggleProfilePicture() {
-            var img = document.getElementById("profile-pic");
-            
-            if (img.src.includes("black-profile")) {
-                img.src = "/src/Screenshot 2025-10-04 161155.png"; 
-            } else {
-                img.src = "/src/Plunderer.jpg"; 
-            }
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/src/output.css">
 </head>
-<body>
-    <section class="h-screen w-full shadow-sm p-8 md:p-16 bg-blue-600 md:bg-gray-600 md:lg:bg-yellow-800 md:xl:bg-black relative">
-        
-        
-        
-        <img src="/src/Screenshot 2025-10-04 161155.png" alt="Profile Picture" id="profile-pic"
-            class="w-48 h-48 rounded-full absolute top-8 left-8 border-8 border-white shadow-xl cursor-pointer hover:scale-105 transition-transform duration-200"
-            onclick="toggleProfilePicture()">
-        
-        <br>
-        <h1 class="text-3xl text-center text-white">Hi There!</h1><br>
-        <p class="text-3xl text-center tracking-wide font-bold text-blue-900 md:text-4xl">JERIC DE CASTRO</p>
-        <p class="text-2xl text-center text-white italic font-serif">Developer | Online Gamer</p>
-        <br/>
+<body class="container">
 
-        
-        <div class="border-8 border-blue-900 shadow-2xl p-8 max-w-4xl mx-auto mt-8 rounded-lg">
-            <p class="text-justify text-base text-center text-white">
-                I'm passionate about <span class="underline decoration-blue-900 decoration-solid decoration-2 underline-offset-4">
+  <section class="bg-slate-700 text-center mt-5 p-20 md:shadow-xl/30 rounded-xl md:drop-shadow-lg mr-5 ml-5">
+    <article class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6">
+      
+      <div class="w-32 h-32 rounded-full overflow-hidden bg-gray-300 hidden md:block flex-shrink-0 border-4 border-white">
+        <img class="w-full h-full object-cover rounded-full" src="/src/Plunderer.jpg" alt="">
+      </div>
+      
+      <div class="text-center md:text-left">
+        <p class="md:text-lg lg:text-xl xl:text-2xl text-white font-sans">Hi There!</p>
+        <h1 class="md:text-3xl lg:text-4xl xl:text-4xl text-white font-semibold text-2xl">Jeric S. De Castro</h1>
+        <p class="md:text-lg lg:text-xl xl:text-2xl text-white text-center md:text-left italic md:lg">Developer | Online Gamer</p>
+      </div>
+    </article>
+    <p class="md:text-lg lg:text-xl xl:text-2xl text-white mt-5 font-sans text-justify">I'm passionate about <span class="underline decoration-blue-900 decoration-solid decoration-2 underline-offset-4">
                 front-end development</span>, where I blend creativity with technical skills to build interactive and visually appealing websites. The process of bringing designs to life and ensuring they function seamlessly across devices is something I truly enjoy. Right now, I’m diving into <span class="underline decoration-blue-900 decoration-solid decoration-2">Tailwind CSS</span>, which has streamlined my workflow and made it easier to create custom, responsive designs. Outside of development, I’m an avid <span class="underline decoration-blue-900 decoration-solid decoration-2">gamer</span> who loves exploring virtual worlds and competing in online multiplayer games. Gaming helps me unwind, challenge myself, and connect with a global community, providing a perfect balance to my career.
-            </p>
+</p>
+  </section>
+<section class="mt-9 container text-center">
+    <h1 class="mb-5 text-blue-900 font-semibold">Places I Wanted to Visit</h1>
+    <article class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Thailand
         </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Korea
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Japan
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Australia
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Hongkong
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          China
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Singapoer
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Indonesia
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Malaysia
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Switzerland
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Dubia
+        </div>
+        <div class="bg-pink-300 text-center font-semibold md:shadow-xl/20 rounded-xl md:drop-shadow-lg p-4">
+          Saudi Arabia
+        </div>
+    </article>
+</section>
 
-    </section>
 </body>
 </html>
